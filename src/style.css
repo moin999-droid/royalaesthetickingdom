@@ -1,0 +1,46 @@
+body{
+  margin:0;
+  padding:0;
+  background:black;
+  font-family:Arial;
+  color:white;
+}
+
+.container{
+  text-align:center;
+  padding:30px;
+}
+
+h1{
+  color:gold;
+  font-size:40px;
+  text-shadow:0 0 15px gold;
+}
+
+.tagline{
+  color:#b366ff;
+  font-size:20px;
+}
+
+.card{
+  background:#111;
+  border:2px solid gold;
+  border-radius:20px;
+  padding:20px;
+  margin:20px auto;
+  width:80%;
+  box-shadow:0 0 20px purple;
+}
+
+h2{
+  color:#00ccff;
+}
+
+ul{
+  list-style:none;
+  padding:0;
+}
+
+li{
+  margin:10px 0;
+}
